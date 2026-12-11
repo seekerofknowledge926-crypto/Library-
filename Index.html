@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Islamic Library</title>
+  <meta name="description" content="Free Islamic books: Aqeedah, Tafseer and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+    <h1>My Islamic Library</h1>
+    <p class="sub">Free books for seeking knowledge. Tap a book to open it on Google Drive.</p>
+    <input id="search" type="search" placeholder="Search by book or author" aria-label="Search books">
+  </header>
+
+  <nav id="filters" class="filters" aria-label="Categories"></nav>
+
+  <main>
+    <p id="count" class="count"></p>
+    <section id="grid" class="grid"></section>
+    <p id="empty" class="empty" hidden>No books found. Try another word or category.</p>
+  </main>
+
+  <footer>
+    <p>May Allah accept it and benefit everyone.</p>
+  </footer>
+
+  <script src="books.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
